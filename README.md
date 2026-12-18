@@ -4,10 +4,10 @@ Static landing pages and small interactive demos for four startup ideas, built f
 
 | Path | Idea | Source |
 |---|---|---|
-| `/erp/` | Zarpa: ERP migration with role-based training for SMBs | `mvp/erp` |
-| `/oficios/` | Oficia: verified home-repair technicians for building managers | `mvp/oficios` |
-| `/house/` | Kasaviva: visual budget planner for staged self-construction | `mvp/house` |
-| `/cam/` | Fluxia: non-biometric footfall and queue analytics for malls | `mvp/cam` |
+| `/erp/` | Zarpa: Excel/paper (OCR) to ERP migration, setup and team training for SMBs | `mvp/erp` |
+| `/oficios/` | Oficia: verified home-repair technicians for households and building managers | `mvp/oficios` |
+| `/house/` | Kasaviva: 3D digital twin and budget planner for staged self-construction | `mvp/house` |
+| `/cam/` | Fluxia: footfall, flow and security analytics for malls and banks | `mvp/cam` |
 
 Each folder is the `dist/` output of a Vite + React + TypeScript project built with `base: './'`, so it works under any path. GitHub Pages serves this repository from `main` / root; `.nojekyll` disables Jekyll processing.
 
